@@ -1,0 +1,85 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.app-root{
+    background-color: black;
+    color: white;
+}
+.logo{
+    color: white;
+    text-decoration: none;
+    font-size: larger;
+    font-weight: 850;
+   
+}
+.site-header{
+ border-bottom: 1px solid white;
+ height: 8vh;
+ display: flex;
+ align-items: center;
+ padding-left: 50px;
+}
+
+.home-page {
+display: flex;
+flex-direction: column;
+
+margin-top: 20px;
+
+}
+.thumb{
+    width: 200px;
+    height: 150px;
+}
+.post-card{
+    width: 250px;
+    height: 250px;
+    border: 1px solid white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+
+}
+.card-body{
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    align-items: center;
+}
+.post-title{
+    font-size: medium;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+.post-image{
+    width: 250px;
+    height: auto;
+}
+.post-title{
+    font-weight: 600;
+}
+
+.posts-grid{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-left: 250px;
+}
+.post-detail{
+     padding-top: 20px;
+     margin-left: 200px;
+}
+.site-footer{
+    width: 100%;
+    height: 50px;
+    border-top: 1px solid white;
+    margin-top: 20px;
+    border-bottom: 1px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

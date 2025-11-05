@@ -1,0 +1,2 @@
+- [x] Edit src/index.css to remove min-height from .post-card and add overflow: hidden to .card-body for equal card dimensions
+- [x] Update PostCard.jsx to limit title to 3 words and description to 8 words, with proper ellipsis handling
